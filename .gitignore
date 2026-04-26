@@ -1,0 +1,20 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+.DS_Store
+*.pyc
+dist/
+build/
+*.egg-info/
+docs/
+
+# Local only — not published
+LINKEDIN_POST.md
+DEMO_SCRIPT.md
+YOUTUBE_SCRIPT.md
+WORKFLOW.md
+docs/workflow.html
